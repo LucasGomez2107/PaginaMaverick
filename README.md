@@ -18,7 +18,11 @@ Un sitio para seguir a los Mavs desde Sudamérica (y el resto del mundo):
 
 - **Node.js 22.13 o superior** (usa `node:sqlite`, que viene incluido, así que no hay dependencias nativas que compilar).
 
-## Correr localmente
+## Forma fácil (Windows): doble clic
+
+Bajá `actualizar-y-prender.bat` y hacele doble clic. Baja la última versión de GitHub, la instala en `%USERPROFILE%\MavSudamerica\app`, la prende y abre http://localhost:3000. La base de datos queda en `%USERPROFILE%\MavSudamerica\datos`, así que las cuentas, el foro y el prode se conservan cuando actualizás. Para apagarla, cerrá la ventana negra.
+
+## Correr localmente (a mano)
 
 ```bash
 npm install
