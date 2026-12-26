@@ -15,6 +15,7 @@ function view(row) {
     body: row.body,
     lang: row.lang,
     author: row.author,
+    auto: !!row.auto,
     created_at: row.created_at,
     updated_at: row.updated_at,
   };
@@ -57,13 +58,22 @@ function fields(b, partial) {
 
 r.get('/diary', (req, res) => {
   const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 20, 1), 200);
-  const rows = db.prepare('SELECT * FROM diary ORDER BY created_at DESC, id DESC LIMIT ?').all(limit);
+  // ?lang=xx: manual entries in any language + automatic chronicles in that language only.
+  const lang = LANGS.includes(req.query.lang) ? req.query.lang : null;
+  const rows = lang
+    ? db.prepare('SELECT * FROM diary WHERE auto = 0 OR lang = ? ORDER BY created_at DESC, id DESC LIMIT ?').all(lang, limit)
+    : db.prepare('SELECT * FROM diary ORDER BY created_at DESC, id DESC LIMIT ?').all(limit);
   res.json({ entries: rows.map(view) });
 });
 
 r.get('/diary/:id', (req, res) => {
-  const row = db.prepare('SELECT * FROM diary WHERE id = ?').get(Number(req.params.id));
+  let row = db.prepare('SELECT * FROM diary WHERE id = ?').get(Number(req.params.id));
   if (!row) return res.status(404).json({ error: 'Entrada no encontrada' });
+  // Automatic chronicle requested in another language: serve the sibling for the same game.
+  const lang = req.query.lang;
+  if (row.auto && row.game_id && LANGS.includes(lang) && lang !== row.lang) {
+    row = db.prepare('SELECT * FROM diary WHERE auto = 1 AND game_id = ? AND lang = ? ORDER BY id DESC LIMIT 1').get(row.game_id, lang) || row;
+  }
   res.json({ entry: view(row) });
 });
 

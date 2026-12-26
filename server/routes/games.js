@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import { db, nowIso, seasonFor, getGame, listGames, scoreGame, getRoster, setRoster, getRosterDetails, kvGet } from '../db.js';
 import { requireAdmin } from '../auth.js';
-import { syncMavs, syncRoster, getTeamSummary, getBoxScore } from '../espn.js';
+import { syncMavs, syncRoster, getTeamSummary, getBoxScore, getTeamComparison } from '../espn.js';
 import { deleteDemo } from '../seed.js';
 
 const r = Router();
@@ -87,6 +87,22 @@ r.get('/games/:id/boxscore', async (req, res, next) => {
     if (!game) return res.status(404).json({ error: 'Partido no encontrado' });
     if (!game.espn_id || game.status === 'scheduled') return res.json({ boxscore: null, reason: 'no_espn' });
     res.json({ boxscore: await getBoxScore(game.espn_id, game.status) });
+  } catch (e) { next(e); }
+});
+
+r.get('/games/:id/compare', async (req, res, next) => {
+  try {
+    const game = getGame(req.params.id);
+    if (!game || !game.opponent_abbr) return res.status(404).json({ error: 'Partido no encontrado' });
+    const [dal, opp] = await Promise.all([getTeamComparison('dal'), getTeamComparison(game.opponent_abbr)]);
+    if (!dal || !opp) return res.status(404).json({ error: 'Estadísticas no disponibles' });
+    const stats = Object.keys(dal).map(key => {
+      const a = dal[key], b = opp[key];
+      let better = null;
+      if (key !== 'pace' && a != null && b != null && a !== b) better = (key === 'opp_ppg' ? a < b : a > b) ? 'dal' : 'opp';
+      return { key, dal: a, opp: b, better };
+    });
+    res.json({ dal: { abbr: 'DAL', name: 'Dallas Mavericks' }, opp: { abbr: game.opponent_abbr, name: game.opponent }, stats });
   } catch (e) { next(e); }
 });
 

@@ -106,6 +106,7 @@ Game object:
 - `GET /api/games?status=scheduled|final|all&limit=&from=ISO&to=ISO&order=asc|desc` → `{games:[...]}` (default: scheduled asc, others desc; `from` inclusive, `to` exclusive)
 - `GET /api/games/:id` → `{game}`
 - `GET /api/games/:id/boxscore` → `{boxscore}` | `{boxscore:null, reason:'no_espn'}` (no `espn_id` or still scheduled) | 404. `boxscore = {status:'final'|'live', lead_changes, teams:[{abbr, name, home, score, linescores:[n..], stats:{fg:'43-88', fgp, tp, tpp, ft, ftp, reb, oreb, dreb, ast, stl, blk, tov, pf, paint, fastbreak, tovpts, largest_lead}, players:[{name, jersey, pos, starter, dnp, reason, min, pts, fg, tp, ft, reb, ast, tov, stl, blk, oreb, dreb, pf, pm}], totals:{same keys as player}}]}`, Dallas first. From the ESPN summary endpoint (`espn.js getBoxScore`): final games cached 30 min, live games 60 s; `boxscore:null` if ESPN fails. UI: `#/game/:id` (`pages/game.js`).
+- `GET /api/games/:id/compare` → `{dal:{abbr:'DAL',name}, opp:{abbr,name}, stats:[{key, dal, opp, better:'dal'|'opp'|null}]}` | 404 `{error}` (no game, no `opponent_abbr` or ESPN unavailable). Keys in order: `win_pct` (0-100), `ppg, opp_ppg, diff, fg_pct, tp_pct, tpm, reb, ast, stl, blk, pace`; 1 decimal, a value ESPN lacks is `null`. Higher is better except `opp_ppg` (lower); `pace` and ties have `better:null`. Pace is estimated as FGA − OREB + TOV + 0.44·FTA. Season data from ESPN team statistics + standings (`espn.js getTeamComparison`), cached 30 min. UI: "Cara a cara" on the home next-game card.
 - `POST /api/games` (admin) body = game fields → `{game}`
 - `PUT /api/games/:id` (admin) partial update; when status becomes/is `final` with leaders → prode predictions for that game are (re)scored
 - `DELETE /api/games/:id` (admin)
@@ -123,7 +124,8 @@ Game object:
 ### Diary ("diario del día de partido", written by admin)
 Entry: `{ id, game_id|null, game: Game|null, title, subtitle, body, lang, author, created_at, updated_at }`
 `body` is plain text with light markdown: paragraphs split by blank line, `## heading`, `**bold**`, `- list`. Render safely on client.
-- `GET /api/diary?limit=` → `{entries:[...]}` (desc) · `GET /api/diary/:id` → `{entry}`
+- `GET /api/diary?limit=&lang=` → `{entries:[...]}` (desc; with `lang`, manual entries + automatic chronicles in that language) · `GET /api/diary/:id?lang=` → `{entry}` (an automatic entry is swapped for its sibling in `lang`). Entries carry `auto: bool`.
+- Automatic chronicles: `server/chronicle.js` (`autoDiary`, every 10 min) writes es/en/pt recaps from the ESPN box score for final games of the last 10 days; kv `diary_auto:<gameId>` marks a game as done, so deleting a chronicle does not bring it back. `AUTO_DIARY=0` disables it.
 - `POST /api/diary`, `PUT /api/diary/:id`, `DELETE /api/diary/:id` (admin)
 
 ### Prode (predictions; account required)

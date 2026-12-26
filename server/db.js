@@ -217,6 +217,7 @@ export const DEFAULT_ROSTER = [
   'Jett Howard', 'Moussa Cisse', 'Morez Johnson Jr.', 'Sergio de Larrea', 'Tarik Biberovic', 'Tobi Lawal',
 ];
 try { db.exec('ALTER TABLE roster ADD COLUMN info TEXT'); } catch { /* column exists */ }
+try { db.exec('ALTER TABLE diary ADD COLUMN auto INTEGER NOT NULL DEFAULT 0'); } catch { /* column exists */ }
 db.exec('CREATE TABLE IF NOT EXISTS kv (key TEXT PRIMARY KEY, value TEXT)');
 export function kvGet(key) {
   const r = db.prepare('SELECT value FROM kv WHERE key = ?').get(key);

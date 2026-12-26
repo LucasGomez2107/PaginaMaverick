@@ -35,3 +35,4 @@
 .dy-body ul { padding-left: 1.3rem; }
 @media (max-width: 900px) { .dy-cols { column-count: 2; } }
 @media (max-width: 600px) { .dy-cols { column-count: 1; } .dy-mast-sub span:first-child { margin: 0; } }
+.dy-auto { color: var(--royal, #0064B1); letter-spacing: .04em; text-transform: uppercase; font-size: .72em; }

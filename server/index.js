@@ -6,6 +6,7 @@ import { cleanupSessions } from './db.js';
 import { seedDemo } from './seed.js';
 import { loadUser } from './auth.js';
 import { startSyncLoop } from './espn.js';
+import { autoDiary } from './chronicle.js';
 import authRoutes from './routes/auth.js';
 import gameRoutes from './routes/games.js';
 import commentRoutes from './routes/comments.js';
@@ -72,4 +73,9 @@ app.use((err, req, res, next) => {
 app.listen(PORT, () => {
   console.log(`MavSudamerica listening on http://localhost:${PORT}`);
   startSyncLoop();
+  if (process.env.ESPN_SYNC !== '0') {
+    // Automatic chronicles: shortly after the first ESPN sync, then every 10 minutes.
+    setTimeout(() => autoDiary(), 20 * 1000).unref();
+    setInterval(() => autoDiary(), 10 * 60 * 1000).unref();
+  }
 });

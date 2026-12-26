@@ -489,3 +489,64 @@ export async function getBoxScore(espnId, gameStatus = 'final') {
     return data;
   } catch { return null; }
 }
+
+// ---------- Head-to-head team comparison ----------
+const STANDINGS_URL = 'https://site.api.espn.com/apis/v2/sports/basketball/nba/standings';
+const round1 = v => (Number.isFinite(v) ? Math.round(v * 10) / 10 : null);
+
+async function standingsEntry(abbr) {
+  const data = await fetchJson(STANDINGS_URL);
+  return (data?.children || []).flatMap(c => c?.standings?.entries || [])
+    .find(e => String(e?.team?.abbreviation || '').toLowerCase() === abbr) || null;
+}
+
+async function teamStatistics(abbr, entry) {
+  const url = key => `${BASE}/basketball/nba/teams/${encodeURIComponent(key)}/statistics`;
+  try {
+    return await fetchJson(url(abbr));
+  } catch (e) {
+    if (!entry?.team?.id) throw e;
+    return fetchJson(url(entry.team.id));
+  }
+}
+
+/** Season averages of an NBA team by abbreviation (responses cached 30 min). Never throws; null on failure. */
+export async function getTeamComparison(oppAbbr) {
+  try {
+    const abbr = String(oppAbbr || '').toLowerCase();
+    if (!abbr) return null;
+    const entry = await standingsEntry(abbr).catch(() => null);
+    const data = await teamStatistics(abbr, entry);
+    const stats = (data?.results?.stats?.categories || []).flatMap(c => c.stats || []);
+    if (!stats.length) return null;
+    const pick = (list, ...names) => {
+      for (const name of names) {
+        const v = list.find(s => s.name === name)?.value;
+        if (Number.isFinite(v)) return v;
+      }
+      return null;
+    };
+    const own = (...names) => pick(stats, ...names);
+    const table = (...names) => pick(entry?.stats || [], ...names);
+    const winPct = table('winPercent');
+    const [fga, oreb, tov, fta] = ['avgFieldGoalsAttempted', 'avgOffensiveRebounds', 'avgTurnovers', 'avgFreeThrowsAttempted']
+      .map(n => own(n));
+    const pace = [fga, oreb, tov, fta].includes(null) ? null : fga - oreb + tov + 0.44 * fta;
+    const out = {
+      win_pct: winPct == null ? null : winPct * 100,
+      ppg: table('avgPointsFor') ?? own('avgPoints'),
+      opp_ppg: table('avgPointsAgainst'),
+      diff: table('differential'),
+      fg_pct: own('fieldGoalPct'),
+      tp_pct: own('threePointPct', 'threePointFieldGoalPct'),
+      tpm: own('avgThreePointFieldGoalsMade'),
+      reb: own('avgRebounds'),
+      ast: own('avgAssists'),
+      stl: own('avgSteals'),
+      blk: own('avgBlocks'),
+      pace,
+    };
+    for (const k of Object.keys(out)) out[k] = round1(out[k]);
+    return out;
+  } catch { return null; }
+}

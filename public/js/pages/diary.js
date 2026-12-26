@@ -1,4 +1,4 @@
-import { el, t, api, registerStrings, isAdmin, loadCSS, fmtDate, fmtDateTime } from '../core.js';
+import { el, t, api, registerStrings, isAdmin, loadCSS, fmtDate, fmtDateTime, getLang } from '../core.js';
 import { renderMarkdown } from '../lib/markdown.js';
 
 registerStrings({
@@ -6,19 +6,19 @@ registerStrings({
     'diary.title': 'El Diario', 'diary.paper': 'El Diario del Partido', 'diary.tagline': 'Crónicas, previas y análisis desde Sudamérica',
     'diary.empty': 'Todavía no hay crónicas publicadas.', 'diary.read': 'Leer nota →', 'diary.notFound': 'Nota no encontrada.',
     'diary.back': '← Portada', 'diary.edit': 'Editar', 'diary.by': 'Por {author}', 'diary.forum': 'Ir al foro del partido', 'diary.final': 'Final',
-    'diary.edition': 'Edición del {date}',
+    'diary.edition': 'Edición del {date}', 'diary.auto': 'Crónica automática',
   },
   en: {
     'diary.title': 'The Diary', 'diary.paper': 'The Game Diary', 'diary.tagline': 'Recaps, previews and analysis from South America',
     'diary.empty': 'No stories published yet.', 'diary.read': 'Read story →', 'diary.notFound': 'Story not found.',
     'diary.back': '← Front page', 'diary.edit': 'Edit', 'diary.by': 'By {author}', 'diary.forum': 'Go to the game forum', 'diary.final': 'Final',
-    'diary.edition': 'Edition of {date}',
+    'diary.edition': 'Edition of {date}', 'diary.auto': 'Automatic recap',
   },
   pt: {
     'diary.title': 'O Diário', 'diary.paper': 'O Diário do Jogo', 'diary.tagline': 'Crônicas, prévias e análises da América do Sul',
     'diary.empty': 'Ainda não há crônicas publicadas.', 'diary.read': 'Ler matéria →', 'diary.notFound': 'Matéria não encontrada.',
     'diary.back': '← Capa', 'diary.edit': 'Editar', 'diary.by': 'Por {author}', 'diary.forum': 'Ir ao fórum do jogo', 'diary.final': 'Final',
-    'diary.edition': 'Edição de {date}',
+    'diary.edition': 'Edição de {date}', 'diary.auto': 'Crônica automática',
   },
 });
 
@@ -50,12 +50,12 @@ async function renderList(container) {
   const wrap = el('div', { class: 'diary-page' }, masthead(), el('div', { class: 'spinner' }));
   container.append(wrap);
   try {
-    const { entries } = await api('/diary?limit=30');
+    const { entries } = await api(`/diary?limit=30&lang=${getLang()}`);
     wrap.querySelector('.spinner')?.remove();
     if (!entries.length) { wrap.append(el('div', { class: 'empty' }, t('diary.empty'))); return; }
     const [lead, ...rest] = entries;
     const card = (e, big) => el('article', { class: big ? 'dy-lead' : 'dy-item' },
-      el('div', { class: 'dy-meta' }, el('span', {}, fmtDate(e.created_at)), e.lang ? el('span', { class: 'dy-lang' }, e.lang.toUpperCase()) : null),
+      el('div', { class: 'dy-meta' }, el('span', {}, fmtDate(e.created_at)), e.auto ? el('span', { class: 'dy-lang dy-auto' }, t('diary.auto')) : e.lang ? el('span', { class: 'dy-lang' }, e.lang.toUpperCase()) : null),
       el('h2', { class: 'dy-h' }, el('a', { href: `#/diary/${e.id}` }, e.title)),
       e.subtitle ? el('p', { class: 'dy-sub' }, e.subtitle) : null,
       el('p', { class: 'dy-excerpt' }, excerpt(e.body, big ? 420 : 180)),
@@ -73,7 +73,7 @@ async function renderEntry(container, params) {
   const wrap = el('div', { class: 'diary-page' }, masthead(), el('div', { class: 'spinner' }));
   container.append(wrap);
   try {
-    const { entry } = await api(`/diary/${params.id}`);
+    const { entry } = await api(`/diary/${params.id}?lang=${getLang()}`);
     wrap.querySelector('.spinner')?.remove();
     wrap.append(el('article', { class: 'dy-article' },
       el('div', { class: 'row dy-bar' },
@@ -82,7 +82,8 @@ async function renderEntry(container, params) {
       el('h1', { class: 'dy-title' }, entry.title),
       entry.subtitle ? el('p', { class: 'dy-deck' }, entry.subtitle) : null,
       el('div', { class: 'dy-byline' },
-        el('span', {}, t('diary.by', { author: entry.author || 'MavSudamerica' })), el('span', {}, fmtDate(entry.created_at))),
+        el('span', {}, t('diary.by', { author: entry.author || 'MavSudamerica' })), el('span', {}, fmtDate(entry.created_at)),
+        entry.auto ? el('span', { class: 'dy-lang dy-auto' }, t('diary.auto')) : null),
       scoreBox(entry.game),
       renderMarkdown(entry.body, 'md dy-body'),
       entry.game ? el('a', { class: 'btn btn-primary btn-sm', href: `#/forum/${entry.game.id}` }, t('diary.forum')) : null));

@@ -1,9 +1,11 @@
-import { t, registerStrings, el, api, loadCSS, fmtDateTime, fmtDate, getUser } from '../core.js';
+import { t, registerStrings, el, api, loadCSS, fmtDateTime, fmtDate, fmtNum, getUser, getLang } from '../core.js';
 import { miniCard } from './roster.js';
 
 registerStrings({
   es: {
     'home.title': 'Inicio', 'home.heroKicker': 'Mavs desde Sudamérica', 'home.heroTitle': 'Día de partido todos los días',
+    'home.heroLive': 'Los Mavs están jugando', 'home.heroToday': 'Hoy juegan los Mavs', 'home.heroTomorrow': 'Mañana hay Mavs',
+    'home.heroDays': 'Faltan {n} días para ver a los Mavs', 'home.heroFallback': 'Dallas se vive desde el sur',
     'home.heroText': 'Estadísticas, foro, diario, prode y juegos para los hinchas de Dallas en Sudamérica.',
     'home.next': 'Próximo partido', 'home.last': 'Último resultado', 'home.noNext': 'Todavía no hay un próximo partido cargado.',
     'home.noLast': 'Todavía no hay resultados.', 'home.predict': 'Hacer mi prode', 'home.discuss': 'Foro del partido', 'home.boxscore': 'Ver estadísticas',
@@ -17,9 +19,12 @@ registerStrings({
     'home.top5': 'Top 5 del prode', 'home.topAll': 'Ver ranking completo', 'home.noTop': 'Nadie sumó puntos todavía. ¡Sé el primero!',
     'home.dallas': 'Dallas partido a partido', 'home.dLast': 'Último', 'home.dNext': 'Próximo', 'home.dNone': 'Sin partidos programados', 'home.dLive': 'EN VIVO', 'home.dNoLast': 'Sin resultados', 'home.final': 'Final', 'home.home': 'Local', 'home.away': 'Visitante', 'home.matchday': 'Matchday', 'home.comments': 'comentarios',
     'home.sRecord': 'Récord', 'home.sSeed': 'en el Oeste', 'home.sStreak': 'Racha',
+    'home.cmp.title': 'Cara a cara', 'home.cmp.win_pct': '% victorias', 'home.cmp.ppg': 'Puntos a favor', 'home.cmp.opp_ppg': 'Puntos en contra', 'home.cmp.diff': 'Diferencia +/-', 'home.cmp.fg_pct': '% de campo', 'home.cmp.tp_pct': '% de triples', 'home.cmp.tpm': 'Triples por partido', 'home.cmp.reb': 'Rebotes', 'home.cmp.ast': 'Asistencias', 'home.cmp.stl': 'Robos', 'home.cmp.blk': 'Tapones', 'home.cmp.pace': 'Ritmo de juego', 'home.cmp.est': 'est.',
   },
   en: {
     'home.title': 'Home', 'home.heroKicker': 'Mavs from South America', 'home.heroTitle': 'Matchday every day',
+    'home.heroLive': 'The Mavs are playing', 'home.heroToday': 'Mavs play tonight', 'home.heroTomorrow': 'Mavs tomorrow',
+    'home.heroDays': '{n} days until the Mavs play', 'home.heroFallback': 'Dallas, lived from the South',
     'home.heroText': 'Stats, forum, diary, prode and games for Dallas fans across South America.',
     'home.next': 'Next game', 'home.last': 'Last result', 'home.noNext': 'No upcoming game loaded yet.',
     'home.noLast': 'No results yet.', 'home.predict': 'Make my prode', 'home.discuss': 'Game forum', 'home.boxscore': 'Box score',
@@ -33,9 +38,12 @@ registerStrings({
     'home.top5': 'Prode top 5', 'home.topAll': 'See full ranking', 'home.noTop': 'Nobody has scored yet. Be the first!',
     'home.dallas': 'Dallas game by game', 'home.dLast': 'Last', 'home.dNext': 'Next', 'home.dNone': 'No games scheduled', 'home.dLive': 'LIVE', 'home.dNoLast': 'No results', 'home.final': 'Final', 'home.home': 'Home', 'home.away': 'Away', 'home.matchday': 'Matchday', 'home.comments': 'comments',
     'home.sRecord': 'Record', 'home.sSeed': 'in the West', 'home.sStreak': 'Streak',
+    'home.cmp.title': 'Head to head', 'home.cmp.win_pct': 'Win %', 'home.cmp.ppg': 'Points for', 'home.cmp.opp_ppg': 'Points against', 'home.cmp.diff': 'Point diff +/-', 'home.cmp.fg_pct': 'FG %', 'home.cmp.tp_pct': '3P %', 'home.cmp.tpm': '3PM per game', 'home.cmp.reb': 'Rebounds', 'home.cmp.ast': 'Assists', 'home.cmp.stl': 'Steals', 'home.cmp.blk': 'Blocks', 'home.cmp.pace': 'Pace', 'home.cmp.est': 'est.',
   },
   pt: {
     'home.title': 'Início', 'home.heroKicker': 'Mavs da América do Sul', 'home.heroTitle': 'Dia de jogo todos os dias',
+    'home.heroLive': 'Os Mavs estão jogando', 'home.heroToday': 'Hoje tem Mavs', 'home.heroTomorrow': 'Amanhã tem Mavs',
+    'home.heroDays': 'Faltam {n} dias para ver os Mavs', 'home.heroFallback': 'Dallas se vive do sul',
     'home.heroText': 'Estatísticas, fórum, diário, bolão e jogos para os torcedores de Dallas na América do Sul.',
     'home.next': 'Próximo jogo', 'home.last': 'Último resultado', 'home.noNext': 'Ainda não há próximo jogo cadastrado.',
     'home.noLast': 'Ainda não há resultados.', 'home.predict': 'Fazer meu bolão', 'home.discuss': 'Fórum do jogo', 'home.boxscore': 'Ver estatísticas',
@@ -49,6 +57,7 @@ registerStrings({
     'home.top5': 'Top 5 do bolão', 'home.topAll': 'Ver ranking completo', 'home.noTop': 'Ninguém pontuou ainda. Seja o primeiro!',
     'home.dallas': 'Dallas jogo a jogo', 'home.dLast': 'Último', 'home.dNext': 'Próximo', 'home.dNone': 'Sem jogos agendados', 'home.dLive': 'AO VIVO', 'home.dNoLast': 'Sem resultados', 'home.final': 'Final', 'home.home': 'Casa', 'home.away': 'Fora', 'home.matchday': 'Matchday', 'home.comments': 'comentários',
     'home.sRecord': 'Recorde', 'home.sSeed': 'no Oeste', 'home.sStreak': 'Sequência',
+    'home.cmp.title': 'Frente a frente', 'home.cmp.win_pct': '% de vitórias', 'home.cmp.ppg': 'Pontos a favor', 'home.cmp.opp_ppg': 'Pontos contra', 'home.cmp.diff': 'Saldo +/-', 'home.cmp.fg_pct': '% de arremessos', 'home.cmp.tp_pct': '% de três', 'home.cmp.tpm': 'Bolas de três por jogo', 'home.cmp.reb': 'Rebotes', 'home.cmp.ast': 'Assistências', 'home.cmp.stl': 'Roubos', 'home.cmp.blk': 'Tocos', 'home.cmp.pace': 'Ritmo de jogo', 'home.cmp.est': 'est.',
   },
 });
 
@@ -104,6 +113,35 @@ function summaryStrip(s) {
   return el('div', { class: 'ms-strip' }, chips);
 }
 
+const PCT_KEYS = new Set(['win_pct', 'fg_pct', 'tp_pct']);
+
+function cmpValue(key, v) {
+  if (v == null) return '—';
+  if (PCT_KEYS.has(key)) return fmtNum(v) + '%';
+  if (key === 'diff') return (v > 0 ? '+' : v < 0 ? '−' : '') + fmtNum(Math.abs(v));
+  return fmtNum(v);
+}
+
+function compareBlock(data) {
+  const side = (s, who) => (s.better == null ? '' : s.better === who ? ' best' : ' worse');
+  const rows = data.stats.map(s => {
+    // the point differential can be negative, so it is shifted before splitting the bars
+    const w = v => (v == null ? 0 : s.key === 'diff' ? Math.max(v + 15, 1) : Math.max(v, 0));
+    const total = w(s.dal) + w(s.opp);
+    const bar = (who) => el('span', { class: `cmp-half cmp-${who}${side(s, who)}` },
+      el('i', { style: `width:${total ? (w(s[who]) / total * 100).toFixed(1) : 0}%` }));
+    return el('li', { class: 'cmp-row' },
+      el('b', { class: `mono cmp-val${side(s, 'dal')}` }, cmpValue(s.key, s.dal)),
+      el('div', { class: 'cmp-mid' },
+        el('span', { class: 'cmp-name' }, t('home.cmp.' + s.key), s.key === 'pace' ? el('small', {}, ` (${t('home.cmp.est')})`) : null),
+        el('div', { class: 'cmp-bars', 'aria-hidden': 'true' }, bar('dal'), bar('opp'))),
+      el('b', { class: `mono cmp-val${side(s, 'opp')}` }, cmpValue(s.key, s.opp)));
+  });
+  return el('div', { class: 'cmp' },
+    el('div', { class: 'cmp-head' }, el('b', {}, data.dal.abbr), el('h3', {}, t('home.cmp.title')), el('b', {}, data.opp.abbr)),
+    el('ul', {}, rows));
+}
+
 function tile(href, num, title, desc) {
   return el('a', { class: 'tile', href }, el('span', { class: 'tile-n outline-num', 'aria-hidden': 'true' }, num), el('h3', {}, title), el('p', {}, desc));
 }
@@ -114,12 +152,14 @@ export default {
     loadCSS('/css/pages/home.css'); loadCSS('/css/pages/roster.css');
     const stops = [];
     container.classList.add('home');
+    const heroH1 = el('h1', {}, t('home.heroFallback'));
+    const heroStamp = el('span', { class: 'stamp' }, t('home.matchday'));
     container.append(el('section', { class: 'hero' },
       el('div', { class: 'hero-copy' },
         el('span', { class: 'kicker' }, t('home.heroKicker')),
-        el('h1', {}, t('home.heroTitle')),
+        heroH1,
         el('p', {}, t('home.heroText'))),
-      el('div', { class: 'hero-art', 'aria-hidden': 'true' }, el('span', { class: 'outline-num' }, 'MS'), el('span', { class: 'stamp' }, t('home.matchday')))));
+      el('div', { class: 'hero-art', 'aria-hidden': 'true' }, el('span', { class: 'outline-num' }, 'MS'), heroStamp)));
 
     const nextBox = el('div', { class: 'ticket ticket-dark next' }, el('div', { class: 'spinner' }));
     const lastBox = el('div', { class: 'ticket last' }, el('div', { class: 'spinner' }));
@@ -141,9 +181,21 @@ export default {
       el('section', { class: 'stack' }, el('h2', {}, t('home.diary')), diaryBox),
       el('section', { class: 'stack' }, el('h2', {}, t('home.top5')), topBox)));
 
-    const [nx, ls, di, lb, ro, sm] = await Promise.all([
-      first('/games?status=scheduled&limit=1'), first('/games?status=final&limit=1'), first('/diary?limit=3'), first('/prode/leaderboard'),
-      first('/roster'), first('/mavs/summary')]);
+    const [nx, ls, di, lb, ro, sm, lv] = await Promise.all([
+      first('/games?status=scheduled&limit=1'), first('/games?status=final&limit=1'), first(`/diary?limit=3&lang=${getLang()}`), first('/prode/leaderboard'),
+      first('/roster'), first('/mavs/summary'), first('/games?status=live&limit=1')]);
+    // hero title: live > today > tomorrow > N days > fallback (calendar days, local timezone)
+    const dayStart = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+    const g0 = nx?.games?.[0];
+    const isLive = !!lv?.games?.[0];
+    const daysAway = g0 ? Math.round((dayStart(new Date(g0.date)) - dayStart(new Date())) / 86400000) : null;
+    const isToday = daysAway === 0;
+    if (isLive) heroH1.textContent = t('home.heroLive');
+    else if (isToday) heroH1.textContent = t('home.heroToday');
+    else if (daysAway === 1) heroH1.textContent = t('home.heroTomorrow');
+    else if (daysAway != null && daysAway >= 2) heroH1.textContent = t('home.heroDays', { n: daysAway });
+    else heroH1.textContent = t('home.heroFallback');
+    heroStamp.style.display = (isLive || isToday) ? '' : 'none';
     if (sm?.summary) summaryBox.append(summaryStrip(sm.summary)); else summaryBox.remove();
     // Dallas teams: last result + next game
     const dteams = (await first('/dallas'))?.teams || [];
@@ -164,7 +216,10 @@ export default {
       nextBox.append(
         el('h2', { class: 'vs' }, el('span', {}, 'DAL'), el('i', {}, g.home ? t('common.vs') : t('common.at')), el('span', {}, g.opponent_abbr || g.opponent)),
         el('p', { class: 'opp' }, g.opponent + ' · ' + (g.home ? t('home.home') : t('home.away'))),
-        el('p', { class: 'mono when' }, t('home.tipoff') + ': ' + fmtDateTime(g.date)), cd.box,
+        el('p', { class: 'mono when' }, t('home.tipoff') + ': ' + fmtDateTime(g.date)), cd.box);
+      const cmpSlot = el('div');
+      first(`/games/${g.id}/compare`).then(d => { if (d?.stats) cmpSlot.replaceWith(compareBlock(d)); else cmpSlot.remove(); });
+      nextBox.append(cmpSlot,
         el('div', { class: 'row' }, el('a', { class: 'btn btn-primary', href: '#/prode' }, t('home.predict')),
           el('a', { class: 'btn', href: '#/forum/' + g.id }, t('home.discuss'))));
     }
