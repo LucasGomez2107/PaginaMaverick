@@ -27,6 +27,7 @@ export function buildIndexes(dir = SEASONS_DIR) {
       coach: s.coach ?? null, playoff: s.playoff ?? null,
     };
     if (s.note) entry.note = s.note;
+    if (Array.isArray(s.series)) entry.series = s.series;
     index.push(entry);
     for (const p of s.players || []) {
       const slug = p.slug || slugify(p.name);

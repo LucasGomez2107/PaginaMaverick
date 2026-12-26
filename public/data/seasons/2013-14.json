@@ -22,7 +22,18 @@
    "apg": 2.7,
    "bpg": 0.6,
    "spg": 0.9,
-   "ppg": 21.7
+   "ppg": 21.7,
+   "adv": {
+    "per": 23.68,
+    "ts": 60.31,
+    "efg": 54.87,
+    "usg": 24.92,
+    "reb_pct": 10.95,
+    "ast_pct": 12.19,
+    "tov_pct": 6.61,
+    "rpm": 5.3,
+    "full": true
+   }
   },
   {
    "name": "Monta Ellis",
@@ -40,7 +51,18 @@
    "apg": 5.7,
    "bpg": 0.3,
    "spg": 1.7,
-   "ppg": 19
+   "ppg": 19,
+   "adv": {
+    "per": 16.83,
+    "ts": 53.16,
+    "efg": 47.77,
+    "usg": 25.14,
+    "reb_pct": 5.64,
+    "ast_pct": 21.39,
+    "tov_pct": 11.99,
+    "rpm": -1.3,
+    "full": true
+   }
   },
   {
    "name": "Vince Carter",
@@ -58,7 +80,18 @@
    "apg": 2.6,
    "bpg": 0.4,
    "spg": 0.8,
-   "ppg": 11.9
+   "ppg": 11.9,
+   "adv": {
+    "per": 15.97,
+    "ts": 53.89,
+    "efg": 49.69,
+    "usg": 21.95,
+    "reb_pct": 8.32,
+    "ast_pct": 17.42,
+    "tov_pct": 8.87,
+    "rpm": 2.21,
+    "full": true
+   }
   },
   {
    "name": "Jose Calderon",
@@ -76,7 +109,18 @@
    "apg": 4.7,
    "bpg": 0.1,
    "spg": 0.9,
-   "ppg": 11.4
+   "ppg": 11.4,
+   "adv": {
+    "per": 15.25,
+    "ts": 59.62,
+    "efg": 58.36,
+    "usg": 16.38,
+    "reb_pct": 4.49,
+    "ast_pct": 30.02,
+    "tov_pct": 8.2,
+    "rpm": -1.03,
+    "full": true
+   }
   },
   {
    "name": "Shawn Marion",
@@ -94,7 +138,18 @@
    "apg": 1.6,
    "bpg": 0.5,
    "spg": 1.2,
-   "ppg": 10.4
+   "ppg": 10.4,
+   "adv": {
+    "per": 13.78,
+    "ts": 53.69,
+    "efg": 52.26,
+    "usg": 14.58,
+    "reb_pct": 11.92,
+    "ast_pct": 12.98,
+    "tov_pct": 9.94,
+    "rpm": -2.56,
+    "full": true
+   }
   },
   {
    "name": "Brandan Wright",
@@ -112,7 +167,18 @@
    "apg": 0.5,
    "bpg": 0.9,
    "spg": 0.6,
-   "ppg": 9.1
+   "ppg": 9.1,
+   "adv": {
+    "per": 23.6,
+    "ts": 69.51,
+    "efg": 67.67,
+    "usg": 15.81,
+    "reb_pct": 13.09,
+    "ast_pct": 6.99,
+    "tov_pct": 7.89,
+    "rpm": -0.64,
+    "full": true
+   }
   },
   {
    "name": "Devin Harris",
@@ -130,7 +196,18 @@
    "apg": 4.5,
    "bpg": 0.1,
    "spg": 0.7,
-   "ppg": 7.9
+   "ppg": 7.9,
+   "adv": {
+    "per": 14.66,
+    "ts": 51.71,
+    "efg": 43.9,
+    "usg": 20.81,
+    "reb_pct": 6,
+    "ast_pct": 32.87,
+    "tov_pct": 10.89,
+    "rpm": 1.07,
+    "full": true
+   }
   },
   {
    "name": "Samuel Dalembert",
@@ -148,7 +225,18 @@
    "apg": 0.5,
    "bpg": 1.2,
    "spg": 0.5,
-   "ppg": 6.6
+   "ppg": 6.6,
+   "adv": {
+    "per": 16.88,
+    "ts": 60.49,
+    "efg": 56.76,
+    "usg": 13.46,
+    "reb_pct": 19.36,
+    "ast_pct": 6.72,
+    "tov_pct": 15.92,
+    "rpm": -0.56,
+    "full": true
+   }
   },
   {
    "name": "DeJuan Blair",
@@ -166,7 +254,18 @@
    "apg": 0.9,
    "bpg": 0.3,
    "spg": 0.8,
-   "ppg": 6.4
+   "ppg": 6.4,
+   "adv": {
+    "per": 17.33,
+    "ts": 55.69,
+    "efg": 53.44,
+    "usg": 18.12,
+    "reb_pct": 17.51,
+    "ast_pct": 11.8,
+    "tov_pct": 12.98,
+    "rpm": -0.55,
+    "full": true
+   }
   },
   {
    "name": "Jae Crowder",
@@ -184,7 +283,18 @@
    "apg": 0.8,
    "bpg": 0.3,
    "spg": 0.8,
-   "ppg": 4.6
+   "ppg": 4.6,
+   "adv": {
+    "per": 11.89,
+    "ts": 55.14,
+    "efg": 52.37,
+    "usg": 12.32,
+    "reb_pct": 8.94,
+    "ast_pct": 14.16,
+    "tov_pct": 9.67,
+    "rpm": 2.9,
+    "full": true
+   }
   },
   {
    "name": "Wayne Ellington",
@@ -202,7 +312,18 @@
    "apg": 0.4,
    "bpg": 0,
    "spg": 0.4,
-   "ppg": 3.2
+   "ppg": 3.2,
+   "adv": {
+    "per": 12.29,
+    "ts": 55.41,
+    "efg": 53.57,
+    "usg": 15.17,
+    "reb_pct": 6.32,
+    "ast_pct": 11.81,
+    "tov_pct": 6.84,
+    "rpm": -1.48,
+    "full": true
+   }
   },
   {
    "name": "Shane Larkin",
@@ -220,7 +341,18 @@
    "apg": 1.5,
    "bpg": 0,
    "spg": 0.5,
-   "ppg": 2.8
+   "ppg": 2.8,
+   "adv": {
+    "per": 8.34,
+    "ts": 44.6,
+    "efg": 42.34,
+    "usg": 17.34,
+    "reb_pct": 4.96,
+    "ast_pct": 27.52,
+    "tov_pct": 15.12,
+    "rpm": -2.36,
+    "full": true
+   }
   },
   {
    "name": "Gal Mekel",
@@ -238,7 +370,18 @@
    "apg": 2,
    "bpg": 0,
    "spg": 0.1,
-   "ppg": 2.4
+   "ppg": 2.4,
+   "adv": {
+    "per": 5.44,
+    "ts": 39.99,
+    "efg": 37.79,
+    "usg": 19.75,
+    "reb_pct": 5.34,
+    "ast_pct": 34,
+    "tov_pct": 16.73,
+    "rpm": -4.51,
+    "full": true
+   }
   },
   {
    "name": "Ricky Ledo",
@@ -256,7 +399,18 @@
    "apg": 0.2,
    "bpg": 0,
    "spg": 0.1,
-   "ppg": 1.7
+   "ppg": 1.7,
+   "adv": {
+    "per": 12.78,
+    "ts": 50.64,
+    "efg": 44.12,
+    "usg": 26.13,
+    "reb_pct": 3.5,
+    "ast_pct": 8.79,
+    "tov_pct": 8.79,
+    "rpm": -1.04,
+    "full": true
+   }
   },
   {
    "name": "Bernard James",
@@ -274,8 +428,27 @@
    "apg": 0.1,
    "bpg": 0.3,
    "spg": 0.1,
-   "ppg": 0.9
+   "ppg": 0.9,
+   "adv": {
+    "per": 8.48,
+    "ts": 50.29,
+    "efg": 47.83,
+    "usg": 10.71,
+    "reb_pct": 16.62,
+    "ast_pct": 7.35,
+    "tov_pct": 24.49,
+    "rpm": -3.36,
+    "full": true
+   }
   }
  ],
- "source": "espn"
+ "source": "espn",
+ "series": [
+  {
+   "round": "first_round",
+   "opp": "SAS",
+   "w": 3,
+   "l": 4
+  }
+ ]
 }

@@ -364,6 +364,22 @@ function athleteInfo(a) {
   };
 }
 
+// Advanced stats (PER, TS%, eFG%, USG%, REB%, AST%, TOV%, RPM) from ESPN's core API. null on failure.
+const advNum = (v, zeroIsNull = true) => {
+  const n = Number(v);
+  return !Number.isFinite(n) || (zeroIsNull && n === 0) ? null : Math.round(n * 100) / 100;
+};
+async function advancedStats(espnId, seasonYear) {
+  try {
+    const d = await fetchJson(`https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/${seasonYear}/types/2/athletes/${encodeURIComponent(espnId)}/statistics`, { useCache: false });
+    const m = {};
+    for (const c of d?.splits?.categories || []) for (const st of c.stats || []) m[st.name] = st.value;
+    const adv = { per: advNum(m.PER), ts: advNum(m.trueShootingPct), efg: advNum(m.effectiveFGPct), usg: advNum(m.usageRate),
+      reb_pct: advNum(m.reboundRate), ast_pct: advNum(m.assistRatio), tov_pct: advNum(m.turnoverRatio), rpm: advNum(m.RPM, false), full: true };
+    return Object.entries(adv).some(([k, v]) => k !== 'full' && v != null) ? adv : null;
+  } catch { return null; }
+}
+
 let rosterSyncing = null;
 export function syncRoster() {
   if (rosterSyncing) return rosterSyncing;
@@ -378,10 +394,12 @@ async function doRosterSync() {
   const athletes = Array.isArray(data?.athletes) ? data.athletes : [];
   if (athletes.length < 8) return { ok: false, error: 'roster vacío' };
   const players = athletes.map(athleteInfo).filter(p => p.name);
+  const seasonYear = Number(data.season?.year) || null; // ESPN season = end year (2027 for 2026-27)
   // Current-season averages, a few requests at a time.
   for (let i = 0; i < players.length; i += 4) {
     await Promise.all(players.slice(i, i + 4).map(async p => {
       try { p.stats = seasonAverages(await fetchJson(ATHLETE_URL(p.espn_id), { useCache: false })); } catch { /* keep null */ }
+      if (seasonYear) p.adv = await advancedStats(p.espn_id, seasonYear);
     }));
   }
   players.sort((a, b) => (b.stats?.ppg ?? -1) - (a.stats?.ppg ?? -1));

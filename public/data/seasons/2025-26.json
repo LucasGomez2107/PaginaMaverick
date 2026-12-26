@@ -21,7 +21,18 @@
    "apg": 4.5,
    "bpg": 0.9,
    "spg": 1.2,
-   "ppg": 21
+   "ppg": 21,
+   "adv": {
+    "per": 18,
+    "ts": 54.78,
+    "efg": 49.83,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 17.35,
+    "tov_pct": 8.84,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Anthony Davis",
@@ -39,7 +50,18 @@
    "apg": 2.8,
    "bpg": 1.7,
    "spg": 1.1,
-   "ppg": 20.4
+   "ppg": 20.4,
+   "adv": {
+    "per": 21.6,
+    "ts": 55.05,
+    "efg": 52.1,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 12,
+    "tov_pct": 8.79,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Naji Marshall",
@@ -57,7 +79,18 @@
    "apg": 3.3,
    "bpg": 0.1,
    "spg": 1.1,
-   "ppg": 15.2
+   "ppg": 15.2,
+   "adv": {
+    "per": 15.46,
+    "ts": 59.18,
+    "efg": 54.81,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 18.36,
+    "tov_pct": 9.06,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "P.J. Washington",
@@ -75,7 +108,18 @@
    "apg": 1.8,
    "bpg": 1.1,
    "spg": 1,
-   "ppg": 14.2
+   "ppg": 14.2,
+   "adv": {
+    "per": 13.11,
+    "ts": 53.72,
+    "efg": 50.76,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 10.54,
+    "tov_pct": 10.11,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Brandon Williams",
@@ -93,7 +137,18 @@
    "apg": 3.9,
    "bpg": 0.3,
    "spg": 0.9,
-   "ppg": 13
+   "ppg": 13,
+   "adv": {
+    "per": 16.85,
+    "ts": 57.21,
+    "efg": 50.08,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 22.62,
+    "tov_pct": 11.05,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Max Christie",
@@ -111,7 +166,18 @@
    "apg": 2,
    "bpg": 0.4,
    "spg": 0.6,
-   "ppg": 12.3
+   "ppg": 12.3,
+   "adv": {
+    "per": 11.07,
+    "ts": 60.1,
+    "efg": 56.55,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 14.62,
+    "tov_pct": 9.29,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Klay Thompson",
@@ -129,7 +195,18 @@
    "apg": 1.4,
    "bpg": 0.3,
    "spg": 0.5,
-   "ppg": 11.7
+   "ppg": 11.7,
+   "adv": {
+    "per": 11.46,
+    "ts": 54.1,
+    "efg": 53.16,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 10.58,
+    "tov_pct": 6.94,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Marvin Bagley III",
@@ -147,7 +224,18 @@
    "apg": 1.3,
    "bpg": 0.7,
    "spg": 0.4,
-   "ppg": 11
+   "ppg": 11,
+   "adv": {
+    "per": 20.26,
+    "ts": 66.09,
+    "efg": 64.72,
+    "usg": null,
+    "reb_pct": 16.28,
+    "ast_pct": 13.7,
+    "tov_pct": 9.83,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "D'Angelo Russell",
@@ -165,7 +253,18 @@
    "apg": 4,
    "bpg": 0.1,
    "spg": 0.5,
-   "ppg": 10.2
+   "ppg": 10.2,
+   "adv": {
+    "per": 12.35,
+    "ts": 51.08,
+    "efg": 47.63,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 25.28,
+    "tov_pct": 11.91,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Khris Middleton",
@@ -183,7 +282,18 @@
    "apg": 2.2,
    "bpg": 0,
    "spg": 0.5,
-   "ppg": 10
+   "ppg": 10,
+   "adv": {
+    "per": 10.98,
+    "ts": 53.35,
+    "efg": 48.24,
+    "usg": null,
+    "reb_pct": 8.57,
+    "ast_pct": 19.91,
+    "tov_pct": 12.22,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Daniel Gafford",
@@ -201,7 +311,18 @@
    "apg": 1.1,
    "bpg": 1.3,
    "spg": 0.8,
-   "ppg": 9.5
+   "ppg": 9.5,
+   "adv": {
+    "per": 18.87,
+    "ts": 67.73,
+    "efg": 65.51,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 11.42,
+    "tov_pct": 12.41,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "John Poulakidas",
@@ -219,7 +340,18 @@
    "apg": 0.8,
    "bpg": 0.3,
    "spg": 0.5,
-   "ppg": 8.8
+   "ppg": 8.8,
+   "adv": {
+    "per": 12.01,
+    "ts": 61.12,
+    "efg": 59.89,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 10.08,
+    "tov_pct": 3.67,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Jaden Hardy",
@@ -237,7 +369,18 @@
    "apg": 0.9,
    "bpg": 0.1,
    "spg": 0.3,
-   "ppg": 6.9
+   "ppg": 6.9,
+   "adv": {
+    "per": 10.95,
+    "ts": 56.6,
+    "efg": 54.55,
+    "usg": null,
+    "reb_pct": 5.11,
+    "ast_pct": 9.97,
+    "tov_pct": 10.65,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Ryan Nembhard",
@@ -255,7 +398,18 @@
    "apg": 5.3,
    "bpg": 0,
    "spg": 0.4,
-   "ppg": 6.6
+   "ppg": 6.6,
+   "adv": {
+    "per": 10.98,
+    "ts": 49.18,
+    "efg": 47.69,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 39.27,
+    "tov_pct": 10.56,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Tyler Smith",
@@ -273,7 +427,18 @@
    "apg": 0.4,
    "bpg": 0,
    "spg": 0.5,
-   "ppg": 4.7
+   "ppg": 4.7,
+   "adv": {
+    "per": 9.67,
+    "ts": 53.19,
+    "efg": 52,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 7.86,
+    "tov_pct": 9.43,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Moussa Cisse",
@@ -291,7 +456,18 @@
    "apg": 0.2,
    "bpg": 1.2,
    "spg": 0.5,
-   "ppg": 4.5
+   "ppg": 4.5,
+   "adv": {
+    "per": 15.98,
+    "ts": 56.43,
+    "efg": 57.39,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 4.75,
+    "tov_pct": 15.82,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Jeremiah Robinson-Earl",
@@ -309,7 +485,18 @@
    "apg": 0.6,
    "bpg": 0,
    "spg": 0.4,
-   "ppg": 4.4
+   "ppg": 4.4,
+   "adv": {
+    "per": 9.38,
+    "ts": 46.79,
+    "efg": 42,
+    "usg": null,
+    "reb_pct": 15.45,
+    "ast_pct": 11.12,
+    "tov_pct": 8.89,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Dereck Lively II",
@@ -327,7 +514,18 @@
    "apg": 1.9,
    "bpg": 1.6,
    "spg": 0.6,
-   "ppg": 4.3
+   "ppg": 4.3,
+   "adv": {
+    "per": 14.98,
+    "ts": 66.96,
+    "efg": 61.11,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 28.63,
+    "tov_pct": 22.03,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Caleb Martin",
@@ -345,7 +543,18 @@
    "apg": 1.4,
    "bpg": 0.3,
    "spg": 0.7,
-   "ppg": 3.9
+   "ppg": 3.9,
+   "adv": {
+    "per": 9.36,
+    "ts": 52.59,
+    "efg": 50.27,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 24.05,
+    "tov_pct": 11.88,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Tyus Jones",
@@ -363,7 +572,18 @@
    "apg": 3.8,
    "bpg": 0,
    "spg": 0.4,
-   "ppg": 3.9
+   "ppg": 3.9,
+   "adv": {
+    "per": 8.3,
+    "ts": 44.83,
+    "efg": 44.04,
+    "usg": null,
+    "reb_pct": 3.88,
+    "ast_pct": 39.17,
+    "tov_pct": 6.16,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "AJ Johnson",
@@ -381,7 +601,18 @@
    "apg": 1.1,
    "bpg": 0.1,
    "spg": 0.2,
-   "ppg": 3.9
+   "ppg": 3.9,
+   "adv": {
+    "per": 5.62,
+    "ts": 41.32,
+    "efg": 35.8,
+    "usg": null,
+    "reb_pct": 6.46,
+    "ast_pct": 17.37,
+    "tov_pct": 11.09,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Dwight Powell",
@@ -399,7 +630,18 @@
    "apg": 1.1,
    "bpg": 0.3,
    "spg": 0.5,
-   "ppg": 3.3
+   "ppg": 3.3,
+   "adv": {
+    "per": 12.63,
+    "ts": 69.87,
+    "efg": 65.35,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 26.23,
+    "tov_pct": 15.81,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Miles Kelly",
@@ -417,8 +659,20 @@
    "apg": 0.9,
    "bpg": 0.1,
    "spg": 0.3,
-   "ppg": 3.1
+   "ppg": 3.1,
+   "adv": {
+    "per": 8.2,
+    "ts": 48.38,
+    "efg": 47.73,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 19.22,
+    "tov_pct": 9.61,
+    "rpm": null,
+    "full": true
+   }
   }
  ],
- "source": "espn"
+ "source": "espn",
+ "series": []
 }

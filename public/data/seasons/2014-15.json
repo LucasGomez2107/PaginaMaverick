@@ -22,7 +22,18 @@
    "apg": 4.1,
    "bpg": 0.3,
    "spg": 1.9,
-   "ppg": 18.9
+   "ppg": 18.9,
+   "adv": {
+    "per": 16.59,
+    "ts": 50.86,
+    "efg": 47.45,
+    "usg": 26.3,
+    "reb_pct": 3.86,
+    "ast_pct": 16.33,
+    "tov_pct": 9.83,
+    "rpm": 0.38,
+    "full": true
+   }
   },
   {
    "name": "Dirk Nowitzki",
@@ -40,7 +51,18 @@
    "apg": 1.9,
    "bpg": 0.4,
    "spg": 0.5,
-   "ppg": 17.3
+   "ppg": 17.3,
+   "adv": {
+    "per": 19.26,
+    "ts": 56.05,
+    "efg": 50.75,
+    "usg": 22.85,
+    "reb_pct": 10.98,
+    "ast_pct": 10.11,
+    "tov_pct": 5.8,
+    "rpm": 1.36,
+    "full": true
+   }
   },
   {
    "name": "Chandler Parsons",
@@ -58,7 +80,18 @@
    "apg": 2.4,
    "bpg": 0.3,
    "spg": 1,
-   "ppg": 15.7
+   "ppg": 15.7,
+   "adv": {
+    "per": 16.36,
+    "ts": 56.73,
+    "efg": 54.16,
+    "usg": 19.24,
+    "reb_pct": 8.1,
+    "ast_pct": 13.75,
+    "tov_pct": 8.2,
+    "rpm": 1.85,
+    "full": true
+   }
   },
   {
    "name": "Amar'e Stoudemire",
@@ -76,7 +109,18 @@
    "apg": 0.3,
    "bpg": 0.2,
    "spg": 0.4,
-   "ppg": 10.8
+   "ppg": 10.8,
+   "adv": {
+    "per": 20.4,
+    "ts": 59.46,
+    "efg": 55.71,
+    "usg": 23.16,
+    "reb_pct": 15.02,
+    "ast_pct": 6.48,
+    "tov_pct": 11.23,
+    "rpm": 0.2,
+    "full": false
+   }
   },
   {
    "name": "Tyson Chandler",
@@ -94,7 +138,18 @@
    "apg": 1.1,
    "bpg": 1.2,
    "spg": 0.6,
-   "ppg": 10.3
+   "ppg": 10.3,
+   "adv": {
+    "per": 20.12,
+    "ts": 69.7,
+    "efg": 66.59,
+    "usg": 11.87,
+    "reb_pct": 20.73,
+    "ast_pct": 11.32,
+    "tov_pct": 14.15,
+    "rpm": 2.06,
+    "full": true
+   }
   },
   {
    "name": "Rajon Rondo",
@@ -112,7 +167,18 @@
    "apg": 6.5,
    "bpg": 0.1,
    "spg": 1.2,
-   "ppg": 9.3
+   "ppg": 9.3,
+   "adv": {
+    "per": 13.49,
+    "ts": 44.75,
+    "efg": 44.73,
+    "usg": 20.71,
+    "reb_pct": 10.13,
+    "ast_pct": 37.69,
+    "tov_pct": 14.71,
+    "rpm": -0.25,
+    "full": false
+   }
   },
   {
    "name": "Devin Harris",
@@ -130,7 +196,18 @@
    "apg": 3.1,
    "bpg": 0.2,
    "spg": 1,
-   "ppg": 8.8
+   "ppg": 8.8,
+   "adv": {
+    "per": 14.86,
+    "ts": 55.86,
+    "efg": 50.86,
+    "usg": 17.82,
+    "reb_pct": 4.39,
+    "ast_pct": 25.84,
+    "tov_pct": 9.27,
+    "rpm": 1.92,
+    "full": true
+   }
   },
   {
    "name": "Brandan Wright",
@@ -148,7 +225,18 @@
    "apg": 0.4,
    "bpg": 1.6,
    "spg": 0.6,
-   "ppg": 8.8
+   "ppg": 8.8,
+   "adv": {
+    "per": 20.44,
+    "ts": 65.97,
+    "efg": 64.19,
+    "usg": 13.85,
+    "reb_pct": null,
+    "ast_pct": 8.41,
+    "tov_pct": 6.98,
+    "rpm": 0.23,
+    "full": false
+   }
   },
   {
    "name": "J.J. Barea",
@@ -166,7 +254,18 @@
    "apg": 3.4,
    "bpg": 0,
    "spg": 0.4,
-   "ppg": 7.5
+   "ppg": 7.5,
+   "adv": {
+    "per": 15.14,
+    "ts": 50.23,
+    "efg": 47.02,
+    "usg": 21.34,
+    "reb_pct": 5.4,
+    "ast_pct": 28.89,
+    "tov_pct": 7.69,
+    "rpm": 1.57,
+    "full": true
+   }
   },
   {
    "name": "Jameer Nelson",
@@ -184,7 +283,18 @@
    "apg": 4.1,
    "bpg": 0.1,
    "spg": 0.7,
-   "ppg": 7.3
+   "ppg": 7.3,
+   "adv": {
+    "per": 12.14,
+    "ts": 50.3,
+    "efg": 49.5,
+    "usg": 21.02,
+    "reb_pct": null,
+    "ast_pct": 28.69,
+    "tov_pct": 12.36,
+    "rpm": -0.72,
+    "full": false
+   }
   },
   {
    "name": "Charlie Villanueva",
@@ -202,7 +312,18 @@
    "apg": 0.3,
    "bpg": 0.3,
    "spg": 0.2,
-   "ppg": 6.3
+   "ppg": 6.3,
+   "adv": {
+    "per": 17.5,
+    "ts": 53.39,
+    "efg": 52.9,
+    "usg": 24.01,
+    "reb_pct": 12.05,
+    "ast_pct": 4.48,
+    "tov_pct": 6.6,
+    "rpm": 0.71,
+    "full": true
+   }
   },
   {
    "name": "Richard Jefferson",
@@ -220,7 +341,18 @@
    "apg": 0.8,
    "bpg": 0.1,
    "spg": 0.4,
-   "ppg": 5.8
+   "ppg": 5.8,
+   "adv": {
+    "per": 11.34,
+    "ts": 57.73,
+    "efg": 54.63,
+    "usg": 14.19,
+    "reb_pct": 8.07,
+    "ast_pct": 12.52,
+    "tov_pct": 10.67,
+    "rpm": -1.48,
+    "full": true
+   }
   },
   {
    "name": "Al-Farouq Aminu",
@@ -238,7 +370,18 @@
    "apg": 0.8,
    "bpg": 0.8,
    "spg": 0.9,
-   "ppg": 5.6
+   "ppg": 5.6,
+   "adv": {
+    "per": 14.45,
+    "ts": 50.38,
+    "efg": 45.94,
+    "usg": 14,
+    "reb_pct": 13.73,
+    "ast_pct": 11.28,
+    "tov_pct": 10.52,
+    "rpm": 0.12,
+    "full": true
+   }
   },
   {
    "name": "Raymond Felton",
@@ -256,7 +399,18 @@
    "apg": 1.4,
    "bpg": 0.1,
    "spg": 0.4,
-   "ppg": 3.7
+   "ppg": 3.7,
+   "adv": {
+    "per": 12.47,
+    "ts": 47.96,
+    "efg": 45.28,
+    "usg": 20.3,
+    "reb_pct": 5.07,
+    "ast_pct": 23.89,
+    "tov_pct": 10.49,
+    "rpm": -1.72,
+    "full": true
+   }
   },
   {
    "name": "Jae Crowder",
@@ -274,7 +428,18 @@
    "apg": 0.5,
    "bpg": 0.2,
    "spg": 0.6,
-   "ppg": 3.6
+   "ppg": 3.6,
+   "adv": {
+    "per": 13.93,
+    "ts": 51.73,
+    "efg": 47.62,
+    "usg": 16.79,
+    "reb_pct": 9.74,
+    "ast_pct": 12.53,
+    "tov_pct": 6.53,
+    "rpm": 0.54,
+    "full": false
+   }
   },
   {
    "name": "Dwight Powell",
@@ -292,7 +457,18 @@
    "apg": 0.4,
    "bpg": 0.3,
    "spg": 0.3,
-   "ppg": 3.4
+   "ppg": 3.4,
+   "adv": {
+    "per": 13.86,
+    "ts": 55.2,
+    "efg": 48.51,
+    "usg": 34.28,
+    "reb_pct": 11.62,
+    "ast_pct": 8.87,
+    "tov_pct": 10.84,
+    "rpm": -2.59,
+    "full": false
+   }
   },
   {
    "name": "Bernard James",
@@ -310,7 +486,18 @@
    "apg": 0.3,
    "bpg": 0.9,
    "spg": 0.1,
-   "ppg": 2.8
+   "ppg": 2.8,
+   "adv": {
+    "per": 16,
+    "ts": 59.27,
+    "efg": 44.44,
+    "usg": 11.12,
+    "reb_pct": 13.54,
+    "ast_pct": 8.49,
+    "tov_pct": 12.73,
+    "rpm": -1.65,
+    "full": true
+   }
   },
   {
    "name": "Greg Smith",
@@ -328,7 +515,18 @@
    "apg": 0.2,
    "bpg": 0.3,
    "spg": 0.2,
-   "ppg": 1.9
+   "ppg": 1.9,
+   "adv": {
+    "per": 10.27,
+    "ts": 60.46,
+    "efg": 61.22,
+    "usg": 8.73,
+    "reb_pct": 11.94,
+    "ast_pct": 10.45,
+    "tov_pct": 12.77,
+    "rpm": -2.71,
+    "full": true
+   }
   },
   {
    "name": "Ricky Ledo",
@@ -346,8 +544,27 @@
    "apg": 0.2,
    "bpg": 0,
    "spg": 0,
-   "ppg": 0.2
+   "ppg": 0.2,
+   "adv": {
+    "per": 6.32,
+    "ts": 42.58,
+    "efg": 38.54,
+    "usg": 33.12,
+    "reb_pct": 8.5,
+    "ast_pct": 12.61,
+    "tov_pct": 17.26,
+    "rpm": -5.09,
+    "full": false
+   }
   }
  ],
- "source": "espn"
+ "source": "espn",
+ "series": [
+  {
+   "round": "first_round",
+   "opp": "HOU",
+   "w": 1,
+   "l": 4
+  }
+ ]
 }

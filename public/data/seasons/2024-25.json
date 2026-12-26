@@ -3,7 +3,7 @@
  "wins": 39,
  "losses": 43,
  "coach": "Jason Kidd",
- "playoff": "missed",
+ "playoff": "play_in",
  "note": "Luka Dončić traspasado a los Lakers el 2 de febrero (llegó Anthony Davis); eliminados en el play-in",
  "players": [
   {
@@ -22,7 +22,18 @@
    "apg": 7.8,
    "bpg": 0.4,
    "spg": 2,
-   "ppg": 28.1
+   "ppg": 28.1,
+   "adv": {
+    "per": 24.11,
+    "ts": 58.73,
+    "efg": 53.61,
+    "usg": null,
+    "reb_pct": 12.83,
+    "ast_pct": 21.75,
+    "tov_pct": 10.17,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Kyrie Irving",
@@ -40,7 +51,18 @@
    "apg": 4.6,
    "bpg": 0.5,
    "spg": 1.3,
-   "ppg": 24.7
+   "ppg": 24.7,
+   "adv": {
+    "per": 19.92,
+    "ts": 59.38,
+    "efg": 54.92,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 16.73,
+    "tov_pct": 8.04,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Anthony Davis",
@@ -58,7 +80,18 @@
    "apg": 4.4,
    "bpg": 2.2,
    "spg": 0.6,
-   "ppg": 20
+   "ppg": 20,
+   "adv": {
+    "per": 26.33,
+    "ts": 58.8,
+    "efg": 53.57,
+    "usg": null,
+    "reb_pct": 19.39,
+    "ast_pct": 13.25,
+    "tov_pct": 8.27,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "P.J. Washington",
@@ -76,7 +109,18 @@
    "apg": 2.3,
    "bpg": 1.1,
    "spg": 1.1,
-   "ppg": 14.7
+   "ppg": 14.7,
+   "adv": {
+    "per": 14.04,
+    "ts": 55.58,
+    "efg": 52.11,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 13.09,
+    "tov_pct": 11.79,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Klay Thompson",
@@ -94,7 +138,18 @@
    "apg": 2,
    "bpg": 0.4,
    "spg": 0.7,
-   "ppg": 14
+   "ppg": 14,
+   "adv": {
+    "per": 12.95,
+    "ts": 55.25,
+    "efg": 53.48,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 12.69,
+    "tov_pct": 7.7,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Naji Marshall",
@@ -112,7 +167,18 @@
    "apg": 3,
    "bpg": 0.2,
    "spg": 1,
-   "ppg": 13.2
+   "ppg": 13.2,
+   "adv": {
+    "per": 15.18,
+    "ts": 58.41,
+    "efg": 55.06,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 18.87,
+    "tov_pct": 10.16,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Daniel Gafford",
@@ -130,7 +196,18 @@
    "apg": 1.4,
    "bpg": 1.8,
    "spg": 0.4,
-   "ppg": 12.3
+   "ppg": 12.3,
+   "adv": {
+    "per": 24.78,
+    "ts": 71.64,
+    "efg": 70.22,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 12.59,
+    "tov_pct": 10.39,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Moses Brown",
@@ -148,7 +225,18 @@
    "apg": 0.5,
    "bpg": 0.8,
    "spg": 1,
-   "ppg": 11.8
+   "ppg": 11.8,
+   "adv": {
+    "per": 22.44,
+    "ts": 70.58,
+    "efg": 69.39,
+    "usg": null,
+    "reb_pct": 20.32,
+    "ast_pct": 2.99,
+    "tov_pct": 16.46,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Kai Jones",
@@ -166,7 +254,18 @@
    "apg": 1.3,
    "bpg": 0.8,
    "spg": 0.8,
-   "ppg": 11.4
+   "ppg": 11.4,
+   "adv": {
+    "per": 20.25,
+    "ts": 80.44,
+    "efg": 80.28,
+    "usg": null,
+    "reb_pct": 14.8,
+    "ast_pct": 15.05,
+    "tov_pct": 10.84,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Max Christie",
@@ -184,7 +283,18 @@
    "apg": 2.5,
    "bpg": 0.3,
    "spg": 0.9,
-   "ppg": 11.2
+   "ppg": 11.2,
+   "adv": {
+    "per": 10.44,
+    "ts": 57.01,
+    "efg": 52.46,
+    "usg": null,
+    "reb_pct": 6.73,
+    "ast_pct": 16.39,
+    "tov_pct": 9.88,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Spencer Dinwiddie",
@@ -202,7 +312,18 @@
    "apg": 4.4,
    "bpg": 0.2,
    "spg": 0.9,
-   "ppg": 11
+   "ppg": 11,
+   "adv": {
+    "per": 13.06,
+    "ts": 55.27,
+    "efg": 49.63,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 28.15,
+    "tov_pct": 8.23,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Quentin Grimes",
@@ -220,7 +341,18 @@
    "apg": 2.1,
    "bpg": 0.2,
    "spg": 0.7,
-   "ppg": 10.2
+   "ppg": 10.2,
+   "adv": {
+    "per": 15.93,
+    "ts": 59.53,
+    "efg": 56.5,
+    "usg": null,
+    "reb_pct": 8.93,
+    "ast_pct": 17.73,
+    "tov_pct": 10.96,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Jaden Hardy",
@@ -238,7 +370,18 @@
    "apg": 1.4,
    "bpg": 0.1,
    "spg": 0.5,
-   "ppg": 8.7
+   "ppg": 8.7,
+   "adv": {
+    "per": 10.49,
+    "ts": 54.89,
+    "efg": 52.66,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 13.17,
+    "tov_pct": 13.34,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Dereck Lively II",
@@ -256,7 +399,18 @@
    "apg": 2.4,
    "bpg": 1.6,
    "spg": 0.6,
-   "ppg": 8.7
+   "ppg": 8.7,
+   "adv": {
+    "per": 20.07,
+    "ts": 70.37,
+    "efg": 70.16,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 24.35,
+    "tov_pct": 11.74,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Dante Exum",
@@ -274,7 +428,18 @@
    "apg": 2.8,
    "bpg": 0.2,
    "spg": 0.6,
-   "ppg": 8.7
+   "ppg": 8.7,
+   "adv": {
+    "per": 13.62,
+    "ts": 58.93,
+    "efg": 56.34,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 24.82,
+    "tov_pct": 9.75,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Brandon Williams",
@@ -292,7 +457,18 @@
    "apg": 2.3,
    "bpg": 0.2,
    "spg": 0.7,
-   "ppg": 8.3
+   "ppg": 8.3,
+   "adv": {
+    "per": 18.39,
+    "ts": 63.35,
+    "efg": 58.51,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 22.89,
+    "tov_pct": 11.75,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Caleb Martin",
@@ -310,7 +486,18 @@
    "apg": 1.9,
    "bpg": 0.2,
    "spg": 0.9,
-   "ppg": 5.4
+   "ppg": 5.4,
+   "adv": {
+    "per": 9.64,
+    "ts": 51.28,
+    "efg": 48.52,
+    "usg": null,
+    "reb_pct": 8.15,
+    "ast_pct": 19.07,
+    "tov_pct": 11.24,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Kessler Edwards",
@@ -328,7 +515,18 @@
    "apg": 1.1,
    "bpg": 0.5,
    "spg": 0.5,
-   "ppg": 4.2
+   "ppg": 4.2,
+   "adv": {
+    "per": 11.32,
+    "ts": 59.69,
+    "efg": 57.78,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 21.14,
+    "tov_pct": 8.05,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Olivier-Maxence Prosper",
@@ -346,7 +544,18 @@
    "apg": 0.8,
    "bpg": 0.1,
    "spg": 0.5,
-   "ppg": 3.9
+   "ppg": 3.9,
+   "adv": {
+    "per": 12.61,
+    "ts": 48.45,
+    "efg": 43.68,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 15.3,
+    "tov_pct": 5.36,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Maxi Kleber",
@@ -364,7 +573,18 @@
    "apg": 1.3,
    "bpg": 0.5,
    "spg": 0.3,
-   "ppg": 3
+   "ppg": 3,
+   "adv": {
+    "per": 5.66,
+    "ts": 48.94,
+    "efg": 45.31,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 25.11,
+    "tov_pct": 13.43,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Kylor Kelley",
@@ -382,7 +602,18 @@
    "apg": 0.3,
    "bpg": 0.3,
    "spg": 0,
-   "ppg": 3
+   "ppg": 3,
+   "adv": {
+    "per": 12.14,
+    "ts": 64.39,
+    "efg": 63.64,
+    "usg": null,
+    "reb_pct": 16.78,
+    "ast_pct": 14.12,
+    "tov_pct": 11.3,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Dwight Powell",
@@ -400,7 +631,18 @@
    "apg": 1,
    "bpg": 0.4,
    "spg": 0.3,
-   "ppg": 2.1
+   "ppg": 2.1,
+   "adv": {
+    "per": 12.86,
+    "ts": 71.32,
+    "efg": 70.49,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 35.97,
+    "tov_pct": 11.77,
+    "rpm": null,
+    "full": true
+   }
   },
   {
    "name": "Markieff Morris",
@@ -418,7 +660,18 @@
    "apg": 0.6,
    "bpg": 0.1,
    "spg": 0.1,
-   "ppg": 1.7
+   "ppg": 1.7,
+   "adv": {
+    "per": 6,
+    "ts": 38.55,
+    "efg": 36.43,
+    "usg": null,
+    "reb_pct": 7.78,
+    "ast_pct": 21.29,
+    "tov_pct": 5.07,
+    "rpm": null,
+    "full": false
+   }
   },
   {
    "name": "Jazian Gortman",
@@ -436,8 +689,33 @@
    "apg": 0.4,
    "bpg": 0.1,
    "spg": 0.1,
-   "ppg": 1.5
+   "ppg": 1.5,
+   "adv": {
+    "per": 6.52,
+    "ts": 48.47,
+    "efg": 47.83,
+    "usg": null,
+    "reb_pct": null,
+    "ast_pct": 16.78,
+    "tov_pct": 13.98,
+    "rpm": null,
+    "full": true
+   }
   }
  ],
- "source": "espn"
+ "source": "espn",
+ "series": [
+  {
+   "round": "play_in",
+   "opp": "SAC",
+   "score": "120-106",
+   "won": true
+  },
+  {
+   "round": "play_in",
+   "opp": "MEM",
+   "score": "106-120",
+   "won": false
+  }
+ ]
 }

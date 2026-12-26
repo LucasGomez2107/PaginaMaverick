@@ -22,7 +22,18 @@
    "apg": 2.6,
    "bpg": 0.6,
    "spg": 0.5,
-   "ppg": 23
+   "ppg": 23,
+   "adv": {
+    "per": 23.52,
+    "ts": 61.18,
+    "efg": 54.54,
+    "usg": 25.45,
+    "reb_pct": 11.99,
+    "ast_pct": 11.17,
+    "tov_pct": 8.05,
+    "rpm": 4.82,
+    "full": true
+   }
   },
   {
    "name": "Jason Terry",
@@ -40,7 +51,18 @@
    "apg": 4.1,
    "bpg": 0.2,
    "spg": 1.1,
-   "ppg": 15.8
+   "ppg": 15.8,
+   "adv": {
+    "per": 15.93,
+    "ts": 54.55,
+    "efg": 50.92,
+    "usg": 23.11,
+    "reb_pct": 3.49,
+    "ast_pct": 19.81,
+    "tov_pct": 9.9,
+    "rpm": 0.45,
+    "full": true
+   }
   },
   {
    "name": "Caron Butler",
@@ -58,7 +80,18 @@
    "apg": 1.6,
    "bpg": 0.3,
    "spg": 1,
-   "ppg": 15
+   "ppg": 15,
+   "adv": {
+    "per": 14.25,
+    "ts": 52.31,
+    "efg": 48.68,
+    "usg": 22.46,
+    "reb_pct": 7.96,
+    "ast_pct": 8.99,
+    "tov_pct": 9.58,
+    "rpm": 1.04,
+    "full": true
+   }
   },
   {
    "name": "Shawn Marion",
@@ -76,7 +109,18 @@
    "apg": 1.4,
    "bpg": 0.6,
    "spg": 0.9,
-   "ppg": 12.5
+   "ppg": 12.5,
+   "adv": {
+    "per": 17.09,
+    "ts": 55.12,
+    "efg": 52.34,
+    "usg": 19.28,
+    "reb_pct": 14.31,
+    "ast_pct": 9.6,
+    "tov_pct": 11.34,
+    "rpm": -2.01,
+    "full": true
+   }
   },
   {
    "name": "Tyson Chandler",
@@ -94,7 +138,18 @@
    "apg": 0.4,
    "bpg": 1.1,
    "spg": 0.5,
-   "ppg": 10.1
+   "ppg": 10.1,
+   "adv": {
+    "per": 18.45,
+    "ts": 69.67,
+    "efg": 65.36,
+    "usg": 12.5,
+    "reb_pct": 19.66,
+    "ast_pct": 4.87,
+    "tov_pct": 13.4,
+    "rpm": 2.91,
+    "full": true
+   }
   },
   {
    "name": "J.J. Barea",
@@ -112,7 +167,18 @@
    "apg": 3.9,
    "bpg": 0,
    "spg": 0.4,
-   "ppg": 9.5
+   "ppg": 9.5,
+   "adv": {
+    "per": 14.82,
+    "ts": 53.55,
+    "efg": 49,
+    "usg": 23.28,
+    "reb_pct": 5.57,
+    "ast_pct": 27.07,
+    "tov_pct": 11.61,
+    "rpm": 0.11,
+    "full": true
+   }
   },
   {
    "name": "Peja Stojakovic",
@@ -130,7 +196,18 @@
    "apg": 0.9,
    "bpg": 0.1,
    "spg": 0.4,
-   "ppg": 8.6
+   "ppg": 8.6,
+   "adv": {
+    "per": 15.25,
+    "ts": 58.82,
+    "efg": 56.61,
+    "usg": 19.67,
+    "reb_pct": null,
+    "ast_pct": 10.21,
+    "tov_pct": 5.99,
+    "rpm": 1.49,
+    "full": false
+   }
   },
   {
    "name": "Rodrigue Beaubois",
@@ -148,7 +225,18 @@
    "apg": 2.3,
    "bpg": 0.3,
    "spg": 0.7,
-   "ppg": 8.4
+   "ppg": 8.4,
+   "adv": {
+    "per": 11.44,
+    "ts": 49.96,
+    "efg": 47.76,
+    "usg": 24.86,
+    "reb_pct": 6.13,
+    "ast_pct": 18.43,
+    "tov_pct": 13.54,
+    "rpm": -0.14,
+    "full": true
+   }
   },
   {
    "name": "Jason Kidd",
@@ -166,7 +254,18 @@
    "apg": 8.2,
    "bpg": 0.4,
    "spg": 1.7,
-   "ppg": 7.9
+   "ppg": 7.9,
+   "adv": {
+    "per": 14.46,
+    "ts": 50.01,
+    "efg": 47.23,
+    "usg": 15.68,
+    "reb_pct": 7.74,
+    "ast_pct": 44.74,
+    "tov_pct": 12.23,
+    "rpm": -0.04,
+    "full": true
+   }
   },
   {
    "name": "DeShawn Stevenson",
@@ -184,7 +283,18 @@
    "apg": 1.1,
    "bpg": 0.1,
    "spg": 0.3,
-   "ppg": 5.3
+   "ppg": 5.3,
+   "adv": {
+    "per": 9.88,
+    "ts": 54.88,
+    "efg": 53.03,
+    "usg": 14.63,
+    "reb_pct": 5.36,
+    "ast_pct": 16.39,
+    "tov_pct": 9.36,
+    "rpm": 0.34,
+    "full": true
+   }
   },
   {
    "name": "Corey Brewer",
@@ -202,7 +312,18 @@
    "apg": 0.9,
    "bpg": 0.2,
    "spg": 0.8,
-   "ppg": 5.3
+   "ppg": 5.3,
+   "adv": {
+    "per": 11.05,
+    "ts": 48.21,
+    "efg": 42.62,
+    "usg": 20.31,
+    "reb_pct": 6.46,
+    "ast_pct": 11.89,
+    "tov_pct": 11.62,
+    "rpm": -0.42,
+    "full": false
+   }
   },
   {
    "name": "Brendan Haywood",
@@ -220,7 +341,18 @@
    "apg": 0.3,
    "bpg": 1,
    "spg": 0.2,
-   "ppg": 4.4
+   "ppg": 4.4,
+   "adv": {
+    "per": 11.71,
+    "ts": 53.18,
+    "efg": 57.4,
+    "usg": 10.9,
+    "reb_pct": 16.52,
+    "ast_pct": 5.12,
+    "tov_pct": 13.75,
+    "rpm": -2,
+    "full": true
+   }
   },
   {
    "name": "Sasha Pavlovic",
@@ -238,7 +370,18 @@
    "apg": 0.7,
    "bpg": 0.3,
    "spg": 0.5,
-   "ppg": 4.1
+   "ppg": 4.1,
+   "adv": {
+    "per": 6.01,
+    "ts": 49.74,
+    "efg": 48.61,
+    "usg": 9.66,
+    "reb_pct": null,
+    "ast_pct": 15.33,
+    "tov_pct": 11.49,
+    "rpm": -4.68,
+    "full": false
+   }
   },
   {
    "name": "Ian Mahinmi",
@@ -256,7 +399,18 @@
    "apg": 0.1,
    "bpg": 0.3,
    "spg": 0.3,
-   "ppg": 3.1
+   "ppg": 3.1,
+   "adv": {
+    "per": 13.74,
+    "ts": 64.51,
+    "efg": 56.12,
+    "usg": 13.42,
+    "reb_pct": 14.39,
+    "ast_pct": 4.79,
+    "tov_pct": 14.96,
+    "rpm": -0.13,
+    "full": true
+   }
   },
   {
    "name": "Alexis Ajinca",
@@ -274,7 +428,18 @@
    "apg": 0.2,
    "bpg": 0.5,
    "spg": 0.3,
-   "ppg": 2.9
+   "ppg": 2.9,
+   "adv": {
+    "per": 12.25,
+    "ts": 50.74,
+    "efg": 48.87,
+    "usg": 18.89,
+    "reb_pct": 13.56,
+    "ast_pct": 5.92,
+    "tov_pct": 10.66,
+    "rpm": 1.44,
+    "full": false
+   }
   },
   {
    "name": "Brian Cardinal",
@@ -292,7 +457,18 @@
    "apg": 0.7,
    "bpg": 0.1,
    "spg": 0.4,
-   "ppg": 2.6
+   "ppg": 2.6,
+   "adv": {
+    "per": 9.72,
+    "ts": 67.18,
+    "efg": 64,
+    "usg": 9.06,
+    "reb_pct": 5.59,
+    "ast_pct": 24.25,
+    "tov_pct": 10.31,
+    "rpm": -5.62,
+    "full": true
+   }
   },
   {
    "name": "Dominique Jones",
@@ -310,7 +486,18 @@
    "apg": 1.1,
    "bpg": 0.2,
    "spg": 0.3,
-   "ppg": 2.3
+   "ppg": 2.3,
+   "adv": {
+    "per": 10.67,
+    "ts": 40.02,
+    "efg": 31.11,
+    "usg": 20.64,
+    "reb_pct": 10.83,
+    "ast_pct": 23.32,
+    "tov_pct": 12.27,
+    "rpm": -2.2,
+    "full": true
+   }
   },
   {
    "name": "Steve Novak",
@@ -328,8 +515,45 @@
    "apg": 0,
    "bpg": 0,
    "spg": 0,
-   "ppg": 1.6
+   "ppg": 1.6,
+   "adv": {
+    "per": 17.89,
+    "ts": 73.74,
+    "efg": 71.64,
+    "usg": 17.99,
+    "reb_pct": 7.57,
+    "ast_pct": 3.87,
+    "tov_pct": 5.16,
+    "rpm": -1.12,
+    "full": false
+   }
   }
  ],
- "source": "espn"
+ "source": "espn",
+ "series": [
+  {
+   "round": "first_round",
+   "opp": "POR",
+   "w": 4,
+   "l": 2
+  },
+  {
+   "round": "second_round",
+   "opp": "LAL",
+   "w": 4,
+   "l": 0
+  },
+  {
+   "round": "conf_finals",
+   "opp": "OKC",
+   "w": 4,
+   "l": 1
+  },
+  {
+   "round": "finals",
+   "opp": "MIA",
+   "w": 4,
+   "l": 2
+  }
+ ]
 }

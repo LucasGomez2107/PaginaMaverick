@@ -94,6 +94,14 @@ node scripts/import-bref-csv.js 2026-27 per_game.csv --wins 10 --losses 5 --coac
 
 Cambiá la temporada, el récord, el entrenador y el estado de playoffs según corresponda.
 
+### Cómo terminó cada temporada y estadísticas avanzadas
+
+- **Desde 2009-10** cada temporada tiene `series` (cómo fue cada serie de playoffs, o los partidos del play-in) y cada jugador tiene `adv` con PER, TS%, eFG%, USG%, REB%, AST%, TOV% y RPM, todos de ESPN.
+- Si un jugador también jugó en otro equipo esa temporada, ESPN da los números de toda su temporada, no solo los de Dallas. La web lo marca con un asterisco.
+- Para actualizarlas: `node scripts/fetch-advanced.js`, o `node scripts/fetch-advanced.js 2024-25` para una sola temporada.
+- Los resultados de playoffs están escritos a mano en la constante `SERIES` de ese script. Cuando termina una temporada, agregá su línea ahí.
+- La temporada en curso se actualiza sola desde ESPN cada 30 minutos, no hace falta correr nada.
+
 ## Publicarlo en internet
 
 ### Render.com (paso a paso)

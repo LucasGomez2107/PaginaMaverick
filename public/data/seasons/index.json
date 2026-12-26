@@ -12,15 +12,30 @@
     "wins": 26,
     "losses": 56,
     "coach": "Jason Kidd",
-    "playoff": "missed"
+    "playoff": "missed",
+    "series": []
   },
   {
     "season": "2024-25",
     "wins": 39,
     "losses": 43,
     "coach": "Jason Kidd",
-    "playoff": "missed",
-    "note": "Luka Dončić traspasado a los Lakers el 2 de febrero (llegó Anthony Davis); eliminados en el play-in"
+    "playoff": "play_in",
+    "note": "Luka Dončić traspasado a los Lakers el 2 de febrero (llegó Anthony Davis); eliminados en el play-in",
+    "series": [
+      {
+        "round": "play_in",
+        "opp": "SAC",
+        "score": "120-106",
+        "won": true
+      },
+      {
+        "round": "play_in",
+        "opp": "MEM",
+        "score": "106-120",
+        "won": false
+      }
+    ]
   },
   {
     "season": "2023-24",
@@ -28,7 +43,33 @@
     "losses": 32,
     "coach": "Jason Kidd",
     "playoff": "finals",
-    "note": "Finales de la NBA (cayeron 4-1 ante Boston)"
+    "note": "Finales de la NBA (cayeron 4-1 ante Boston)",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "LAC",
+        "w": 4,
+        "l": 2
+      },
+      {
+        "round": "second_round",
+        "opp": "OKC",
+        "w": 4,
+        "l": 2
+      },
+      {
+        "round": "conf_finals",
+        "opp": "MIN",
+        "w": 4,
+        "l": 1
+      },
+      {
+        "round": "finals",
+        "opp": "BOS",
+        "w": 1,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2022-23",
@@ -36,7 +77,8 @@
     "losses": 44,
     "coach": "Jason Kidd",
     "playoff": "missed",
-    "note": "Kyrie Irving llegó vía traspaso en febrero"
+    "note": "Kyrie Irving llegó vía traspaso en febrero",
+    "series": []
   },
   {
     "season": "2021-22",
@@ -44,7 +86,27 @@
     "losses": 30,
     "coach": "Jason Kidd",
     "playoff": "conf_finals",
-    "note": "Primer año de Jason Kidd; Finales del Oeste (cayeron 4-1 ante Golden State)"
+    "note": "Primer año de Jason Kidd; Finales del Oeste (cayeron 4-1 ante Golden State)",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "UTA",
+        "w": 4,
+        "l": 2
+      },
+      {
+        "round": "second_round",
+        "opp": "PHX",
+        "w": 4,
+        "l": 3
+      },
+      {
+        "round": "conf_finals",
+        "opp": "GSW",
+        "w": 1,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2020-21",
@@ -52,7 +114,15 @@
     "losses": 30,
     "coach": "Rick Carlisle",
     "playoff": "first_round",
-    "note": "Temporada de 72 partidos; cayeron 4-3 ante los Clippers"
+    "note": "Temporada de 72 partidos; cayeron 4-3 ante los Clippers",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "LAC",
+        "w": 3,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2019-20",
@@ -60,7 +130,15 @@
     "losses": 32,
     "coach": "Rick Carlisle",
     "playoff": "first_round",
-    "note": "Temporada interrumpida por la COVID-19 (75 partidos, burbuja de Orlando); cayeron 4-2 ante los Clippers"
+    "note": "Temporada interrumpida por la COVID-19 (75 partidos, burbuja de Orlando); cayeron 4-2 ante los Clippers",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "LAC",
+        "w": 2,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2018-19",
@@ -68,7 +146,8 @@
     "losses": 49,
     "coach": "Rick Carlisle",
     "playoff": "missed",
-    "note": "Rookie del Año Luka Dončić; última temporada de Dirk Nowitzki"
+    "note": "Rookie del Año Luka Dončić; última temporada de Dirk Nowitzki",
+    "series": []
   },
   {
     "season": "2017-18",
@@ -76,14 +155,16 @@
     "losses": 58,
     "coach": "Rick Carlisle",
     "playoff": "missed",
-    "note": "Selección de Dennis Smith Jr. y Dirk supera a Wilt Chamberlain en puntos de por vida"
+    "note": "Selección de Dennis Smith Jr. y Dirk supera a Wilt Chamberlain en puntos de por vida",
+    "series": []
   },
   {
     "season": "2016-17",
     "wins": 33,
     "losses": 49,
     "coach": "Rick Carlisle",
-    "playoff": "missed"
+    "playoff": "missed",
+    "series": []
   },
   {
     "season": "2015-16",
@@ -91,7 +172,15 @@
     "losses": 40,
     "coach": "Rick Carlisle",
     "playoff": "first_round",
-    "note": "Cayeron 4-1 ante Oklahoma City"
+    "note": "Cayeron 4-1 ante Oklahoma City",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "OKC",
+        "w": 1,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2014-15",
@@ -99,7 +188,15 @@
     "losses": 32,
     "coach": "Rick Carlisle",
     "playoff": "first_round",
-    "note": "Cayeron 4-1 ante Houston"
+    "note": "Cayeron 4-1 ante Houston",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "HOU",
+        "w": 1,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2013-14",
@@ -107,7 +204,15 @@
     "losses": 33,
     "coach": "Rick Carlisle",
     "playoff": "first_round",
-    "note": "Cayeron 4-3 ante San Antonio"
+    "note": "Cayeron 4-3 ante San Antonio",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "SAS",
+        "w": 3,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2012-13",
@@ -115,7 +220,8 @@
     "losses": 41,
     "coach": "Rick Carlisle",
     "playoff": "missed",
-    "note": "Primera vez sin playoffs desde 2000"
+    "note": "Primera vez sin playoffs desde 2000",
+    "series": []
   },
   {
     "season": "2011-12",
@@ -123,7 +229,15 @@
     "losses": 30,
     "coach": "Rick Carlisle",
     "playoff": "first_round",
-    "note": "Temporada recortada por el cierre patronal (66 partidos); barridos 4-0 por Oklahoma City"
+    "note": "Temporada recortada por el cierre patronal (66 partidos); barridos 4-0 por Oklahoma City",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "OKC",
+        "w": 0,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2010-11",
@@ -131,7 +245,33 @@
     "losses": 25,
     "coach": "Rick Carlisle",
     "playoff": "champion",
-    "note": "Primer campeonato de la franquicia (4-2 a Miami en las Finales)"
+    "note": "Primer campeonato de la franquicia (4-2 a Miami en las Finales)",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "POR",
+        "w": 4,
+        "l": 2
+      },
+      {
+        "round": "second_round",
+        "opp": "LAL",
+        "w": 4,
+        "l": 0
+      },
+      {
+        "round": "conf_finals",
+        "opp": "OKC",
+        "w": 4,
+        "l": 1
+      },
+      {
+        "round": "finals",
+        "opp": "MIA",
+        "w": 4,
+        "l": 2
+      }
+    ]
   },
   {
     "season": "2009-10",
@@ -139,7 +279,15 @@
     "losses": 27,
     "coach": "Rick Carlisle",
     "playoff": "first_round",
-    "note": "Cayeron 4-2 ante San Antonio"
+    "note": "Cayeron 4-2 ante San Antonio",
+    "series": [
+      {
+        "round": "first_round",
+        "opp": "SAS",
+        "w": 2,
+        "l": 4
+      }
+    ]
   },
   {
     "season": "2008-09",
