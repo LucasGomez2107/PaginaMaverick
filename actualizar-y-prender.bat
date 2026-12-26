@@ -51,7 +51,7 @@ if not exist "%SRC%\package.json" goto :downloadfail
 
 rem ---- 4. Copiar a la carpeta de la pagina ----
 echo  [2/4] Copiando archivos...
-robocopy "%SRC%" "%APP%" /MIR /XD node_modules data /NFL /NDL /NJH /NJS /NP /R:1 /W:1 >nul
+robocopy "%SRC%" "%APP%" /MIR /XD node_modules /NFL /NDL /NJH /NJS /NP /R:1 /W:1 >nul
 if errorlevel 8 goto :copyfail
 rmdir /s /q "%WORK%" >nul 2>&1
 goto :install
